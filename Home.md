@@ -1,0 +1,1 @@
+Welcome to the dota-2-lua-abilities wiki!
