@@ -1,4 +1,8 @@
-I'll use this wiki for tutorials in creating Dota 2 Lua abilities.
+I'll use this wiki for tutorials in creating Dota 2 Lua abilities. Initially, the tutorial was published on my [dotafire](https://www.dotafire.com/dota-2/blog/elfansoer) blogs, but I think it is not suitable for code-heavy writings, so I copied them here.
+
+The repository used in this tutorial is in `tutorial` branch, which is simpler but no sfx and fancy animations.
+
+Might be a while later to continue the tutorial, but at least it's far enough.
 
 Here you go.
 1. [[Ability Form|Ability-Lua-Tutorial-1:-Ability-Form]]
