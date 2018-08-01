@@ -1,4 +1,3 @@
-# Registering and Testing Ability
 Time to make the dream come true.
 
 ## Dota 2 Addon: Ability Lua Example
@@ -45,7 +44,7 @@ First of all, make sure you place your script files in the correct folder. In th
 [`"lua_abilities/antimage_spell_shield_lua/antimage_spell_shield_lua"`](https://github.com/Elfansoer/dota-2-lua-abilities/blob/tutorial/scripts/vscripts/lua_abilities/antimage_spell_shield_lua/antimage_spell_shield_lua.txt#L13).
 
 So, the `.txt` file and main lua's file path should be
-[`".../lua_ability_example/scripts/vscripts/lua_abilities/antimage_spell_shield_lua/antimage_spell_shield_lua.lua"`](https://github.com/Elfansoer/dota-2-lua-abilities/blob/tutorial/scripts/vscripts/lua_abilities/antimage_spell_shield_lua/antimage_spell_shield_lua.lua).<br>
+[`".../lua_ability_example/scripts/vscripts/lua_abilities/antimage_spell_shield_lua/antimage_spell_shield_lua.lua"`](https://github.com/Elfansoer/dota-2-lua-abilities/blob/tutorial/scripts/vscripts/lua_abilities/antimage_spell_shield_lua/).<br>
 The rest of supporting files should be within the same folder. You may store in different folder, but make sure you set it correctly on the ability form, okay?
 
 ### Register at `npc_abilities_custom.txt`
