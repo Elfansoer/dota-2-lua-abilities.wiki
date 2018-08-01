@@ -1,4 +1,4 @@
-<p align="center">Time to make the dream come true.</p>
+<p align="center"> <i>Time to make the dream come true.</i> </p>
 
 ## Dota 2 Addon: Ability Lua Example
 Valve actually made their own tutorial on how to create custom abilities using lua. Well, "giving examples" is more accurate, but still it's very useful. The tutorial is an addon (custom game) named `ability_lua_example`.
