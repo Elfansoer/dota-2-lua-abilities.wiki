@@ -12,3 +12,4 @@ Here you go.
 5. [[Ogre Magi's Fireblast|Ability-Lua-Tutorial-5:-Ogre-Magi's-Fireblast]]
 6. [[Chaos Knight's Chaos Bolt|Ability-Lua-Tutorial-6:-Chaos-Knight's-Chaos-Bolt]]
 7. [[Slardar's Slithereen Crush|Ability-Lua-Tutorial-7:-Slardar's-Slithereen-Crush]]
+8. [[Slark's Dark Pact|Ability-Lua-Tutorial-8:-Slark's-Dark-Pact]]
